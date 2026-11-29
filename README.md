@@ -51,3 +51,5 @@ streamlit run app.py
 ├── data_summary.csv    # churn rate by contract type (feeds the dashboard chart)
 └── requirements.txt
 ```
+<img width="1334" height="1258" alt="image" src="https://github.com/user-attachments/assets/2bc41092-822a-4d2b-84a1-0251c0de2abd" />
+
