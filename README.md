@@ -20,10 +20,10 @@ An end-to-end churn prediction project: customer data is prepared with SQL (JOIN
 ## Results (synthetic demo data, 2,000 rows)
 | Metric | Value |
 |---|---|
-| Cross-validation ROC-AUC | 0.765 |
-| Test ROC-AUC | 0.695 |
-| Test accuracy | 0.648 |
-| Test F1 | 0.596 |
+| Cross-validation ROC-AUC | 0.763 |
+| Test ROC-AUC | 0.699 |
+| Test accuracy | 0.658 |
+| Test F1 | 0.603 |
 
 The synthetic labels are deliberately noisy, so the scores are moderate. Run the project on your own data to get meaningful numbers.
 

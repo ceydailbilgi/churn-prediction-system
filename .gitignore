@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+# Virtual environments
+venv/
+.venv/
+
+# Trained model (regenerate with train_model.py)
+*.pkl
+
+# Editor settings
+.vscode/
