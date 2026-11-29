@@ -1,0 +1,14 @@
+{
+  "data_source": "synthetic",
+  "n_samples": 2000,
+  "cv_roc_auc": 0.7651,
+  "test_roc_auc": 0.6946,
+  "test_accuracy": 0.6475,
+  "test_f1": 0.596,
+  "best_params": {
+    "n_estimators": 209,
+    "max_depth": 2,
+    "learning_rate": 0.024941650102812202,
+    "subsample": 0.6776690934337312
+  }
+}

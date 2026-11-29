@@ -6,4 +6,4 @@ optuna
 streamlit
 plotly
 joblib
-pyodbc
+pyodbc  # only needed for --source sql

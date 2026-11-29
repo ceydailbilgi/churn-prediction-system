@@ -1,0 +1,4 @@
+contract_type,customers,churn_rate_pct
+Monthly,1031,59.2
+OneYear,594,35.9
+TwoYear,375,21.9
